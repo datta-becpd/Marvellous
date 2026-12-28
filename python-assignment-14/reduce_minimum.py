@@ -1,6 +1,6 @@
 from functools import reduce
 
-def reduce_max():
+def reduce_min():
     data = [1, 2, 3, 4, 5]
     print(f"Input data: {data}")
     
@@ -8,7 +8,7 @@ def reduce_max():
     print(f"Minimum element is: {rdata}")      
 
 def main():
-    reduce_max()
+    reduce_min()
 
 if __name__ == "__main__":
     main()
